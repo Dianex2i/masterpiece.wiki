@@ -11,6 +11,22 @@ L'utilisateur pourra parcourir la liste des coordonnées de traducteurs, verra e
 Cet application est destiné à tout public qui souhaite solliciter un traducteur dans le cadre d'un événement. 
 L'administrateur doit mettre à jour les coordonnées des traducteurs, ainsi que leur disponibilité. 
 
+## Identifier les principales fonctionnalités
+
+### Fonctionnalité n°1 
+
+Action d'utilisateur 
+
+### Fonctionnalité n°2
+
+Action d'administrateur
+
+
+
+
+
+
+
 
 
 

@@ -1,4 +1,4 @@
-##Pitch du projet
+## Pitch du projet
 
 Problème : Recherche d'un traducteur disponible pour un rendez-vous/réunion/etc. à la date indiquée. 
 L'utilisateur doit passer autant de temps à chercher sur le net, appeler/envoyer un mail pour le devis avant d'attendre la réponse pendant un moment. Ce sera encore plus compliqué de trouver un traducteur disponible si on a un événement dans un court temps.

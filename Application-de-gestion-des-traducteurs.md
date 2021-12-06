@@ -15,11 +15,15 @@ L'administrateur doit mettre à jour les coordonnées des traducteurs, ainsi que
 
 ### Fonctionnalité n°1 
 
-Action d'utilisateur 
+En tant qu'utilisateur, je peux rechercher un traducteur disponible pour mon prochain rendez-vous
 
 ### Fonctionnalité n°2
 
-Action d'administrateur
+En tant qu'administrateur, je mets à jour les coordonnées des traducteurs, ainsi que leur disponibilité en temps réel.
+
+### Fonctionnalité n°3
+
+
 
 
 
